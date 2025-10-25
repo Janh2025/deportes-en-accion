@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Deportes en Acción</title>
+  <link rel="stylesheet" href="Estilos/style.css">
+</head>
+<body>
+  <header>
+    <h1>Deportes en Acción</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="futbol.html">Fútbol</a></li>
+        <li><a href="baloncesto.html">Baloncesto</a></li>
+        <li><a href="tenis.html">Tenis</a></li>
+        <li><a href="natacion.html">Natación</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Contáctanos</h2>
+    <p>Rellena el siguiente formulario para enviarnos tus dudas o comentarios:</p>
+
+    <form action="#" method="post" class="formulario">
+      <label for="nombre">Nombre completo:</label><br>
+      <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required><br><br>
+
+      <label for="correo">Correo electrónico:</label><br>
+      <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required><br><br>
+
+      <label for="deporte">Deporte de interés:</label><br>
+      <select id="deporte" name="deporte" required>
+        <option value="">Selecciona un deporte</option>
+        <option value="futbol">Fútbol</option>
+        <option value="baloncesto">Baloncesto</option>
+        <option value="tenis">Tenis</option>
+        <option value="natacion">Natación</option>
+      </select><br><br>
+
+      <label for="mensaje">Mensaje:</label><br>
+      <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea><br><br>
+
+      <input type="submit" value="Enviar">
+      <input type="reset" value="Limpiar">
+    </form>
+  </main>
+
+  <footer>
+    <p>Síguenos en:</p>
+    <a href="https://www.facebook.com" target="_blank">Facebook</a> |
+    <a href="https://www.instagram.com" target="_blank">Instagram</a> |
+    <a href="https://www.twitter.com" target="_blank">Twitter</a>
+  </footer>
+</body>
+</html>
